@@ -2,101 +2,361 @@
   {
     "headline": "Economic Growth Continues Amid Global Uncertainty",
     "topic": "Business",
-    "keywords": ["economy", "business", "finance"]
+    "keywords": [
+      "economy",
+      "business",
+      "finance"
+    ]
   },
   {
     "headline": "1.5 Billion Tune-in to the World Cup Final",
     "topic": "Sport",
-    "keywords": ["soccer", "world cup", "tv"]
+    "keywords": [
+      "soccer",
+      "world cup",
+      "tv"
+    ]
   },
   {
     "headline": "Central Banks Signal Slower Pace of Interest Rate Cuts",
     "topic": "Business",
-    "keywords": ["interest rates", "central bank", "inflation"]
+    "keywords": [
+      "interest rates",
+      "central bank",
+      "inflation"
+    ]
   },
   {
     "headline": "Startup Raises $200 Million to Build Cheaper Battery Storage",
     "topic": "Business",
-    "keywords": ["startup", "funding", "energy storage"]
+    "keywords": [
+      "startup",
+      "funding",
+      "energy storage"
+    ]
   },
   {
     "headline": "New AI Model Can Summarise Legal Contracts in Seconds",
     "topic": "Technology",
-    "keywords": ["ai", "machine learning", "legal tech"]
+    "keywords": [
+      "ai",
+      "machine learning",
+      "legal tech"
+    ]
   },
   {
     "headline": "Open-Source Database Overtakes Rivals in Developer Survey",
     "topic": "Technology",
-    "keywords": ["database", "open source", "developers"]
+    "keywords": [
+      "database",
+      "open source",
+      "developers"
+    ]
   },
   {
     "headline": "Quantum Computing Milestone Brings Error Rates Down Sharply",
     "topic": "Technology",
-    "keywords": ["quantum", "computing", "research"]
+    "keywords": [
+      "quantum",
+      "computing",
+      "research"
+    ]
   },
   {
     "headline": "Marathon Record Broken on Flat Course in Berlin",
     "topic": "Sport",
-    "keywords": ["marathon", "running", "world record"]
+    "keywords": [
+      "marathon",
+      "running",
+      "world record"
+    ]
   },
   {
     "headline": "Underdogs Clinch Championship With Last-Minute Basket",
     "topic": "Sport",
-    "keywords": ["basketball", "championship", "upset"]
+    "keywords": [
+      "basketball",
+      "championship",
+      "upset"
+    ]
   },
   {
     "headline": "Scientists Discover Coral Reef Thriving in Deep Ocean Waters",
     "topic": "Science",
-    "keywords": ["coral", "ocean", "marine biology"]
+    "keywords": [
+      "coral",
+      "ocean",
+      "marine biology"
+    ]
   },
   {
     "headline": "Telescope Captures Detailed Image of Distant Exoplanet Atmosphere",
     "topic": "Science",
-    "keywords": ["space", "exoplanet", "astronomy"]
+    "keywords": [
+      "space",
+      "exoplanet",
+      "astronomy"
+    ]
   },
   {
     "headline": "Trial of Gene Therapy Shows Promise for Inherited Blindness",
     "topic": "Health",
-    "keywords": ["gene therapy", "clinical trial", "vision"]
+    "keywords": [
+      "gene therapy",
+      "clinical trial",
+      "vision"
+    ]
   },
   {
     "headline": "Study Links Regular Walking to Lower Risk of Heart Disease",
     "topic": "Health",
-    "keywords": ["exercise", "heart", "wellbeing"]
+    "keywords": [
+      "exercise",
+      "heart",
+      "wellbeing"
+    ]
   },
   {
     "headline": "Record Heatwave Strains Power Grids Across Southern Europe",
     "topic": "Environment",
-    "keywords": ["heatwave", "climate", "energy"]
+    "keywords": [
+      "heatwave",
+      "climate",
+      "energy"
+    ]
   },
   {
     "headline": "City Introduces Car-Free Zones to Cut Air Pollution",
     "topic": "Environment",
-    "keywords": ["pollution", "urban planning", "transport"]
+    "keywords": [
+      "pollution",
+      "urban planning",
+      "transport"
+    ]
   },
   {
     "headline": "Streaming Drama Breaks Viewing Records in Opening Weekend",
     "topic": "Entertainment",
-    "keywords": ["streaming", "tv series", "ratings"]
+    "keywords": [
+      "streaming",
+      "tv series",
+      "ratings"
+    ]
   },
   {
     "headline": "Independent Film Wins Top Prize at International Festival",
     "topic": "Entertainment",
-    "keywords": ["film", "festival", "awards"]
+    "keywords": [
+      "film",
+      "festival",
+      "awards"
+    ]
   },
   {
     "headline": "Government Unveils Plan to Expand High-Speed Rail Network",
     "topic": "Politics",
-    "keywords": ["rail", "infrastructure", "government"]
+    "keywords": [
+      "rail",
+      "infrastructure",
+      "government"
+    ]
   },
   {
     "headline": "Education Reform Bill Proposes Smaller Class Sizes",
     "topic": "Politics",
-    "keywords": ["education", "schools", "legislation"]
+    "keywords": [
+      "education",
+      "schools",
+      "legislation"
+    ]
   },
   {
     "headline": "Local Bakery Wins National Award for Sourdough Innovation",
     "topic": "Food",
-    "keywords": ["bakery", "bread", "award"]
+    "keywords": [
+      "bakery",
+      "bread",
+      "award"
+    ]
+  },
+  {
+    "headline": "Housing Market Cools as Mortgage Costs Weigh on Buyers",
+    "topic": "Business",
+    "keywords": [
+      "housing",
+      "mortgages",
+      "property"
+    ]
+  },
+  {
+    "headline": "Cybersecurity Firms Warn of Surge in AI-Generated Phishing Emails",
+    "topic": "Technology",
+    "keywords": [
+      "cybersecurity",
+      "phishing",
+      "ai"
+    ]
+  },
+  {
+    "headline": "Electric Vehicle Sales Hit New High as Charging Network Expands",
+    "topic": "Technology",
+    "keywords": [
+      "electric vehicles",
+      "charging",
+      "transport"
+    ]
+  },
+  {
+    "headline": "Tennis Star Announces Retirement After Two-Decade Career",
+    "topic": "Sport",
+    "keywords": [
+      "tennis",
+      "retirement",
+      "grand slam"
+    ]
+  },
+  {
+    "headline": "Rugby Nations Agree to Overhaul Calendar to Reduce Player Injuries",
+    "topic": "Sport",
+    "keywords": [
+      "rugby",
+      "injuries",
+      "fixtures"
+    ]
+  },
+  {
+    "headline": "Researchers Develop Biodegradable Plastic From Seaweed",
+    "topic": "Science",
+    "keywords": [
+      "plastic",
+      "seaweed",
+      "sustainability"
+    ]
+  },
+  {
+    "headline": "Sleep Study Finds Teenagers Benefit From Later School Start Times",
+    "topic": "Health",
+    "keywords": [
+      "sleep",
+      "teenagers",
+      "schools"
+    ]
+  },
+  {
+    "headline": "Wildfire Season Extends as Dry Conditions Persist Across Region",
+    "topic": "Environment",
+    "keywords": [
+      "wildfire",
+      "drought",
+      "climate change"
+    ]
+  },
+  {
+    "headline": "Museum Reopens After Major Restoration With Interactive Exhibits",
+    "topic": "Culture",
+    "keywords": [
+      "museum",
+      "history",
+      "exhibition"
+    ]
+  },
+  {
+    "headline": "Budget Airlines Add New Winter Routes as Travel Demand Rebounds",
+    "topic": "Travel",
+    "keywords": [
+      "airlines",
+      "flights",
+      "tourism"
+    ]
+  },
+  {
+    "headline": "Supermarket Prices Ease for First Time in Two Years",
+    "topic": "Business",
+    "keywords": [
+      "food prices",
+      "inflation",
+      "retail"
+    ]
+  },
+  {
+    "headline": "Chipmakers Race to Expand Capacity as Demand for AI Hardware Soars",
+    "topic": "Technology",
+    "keywords": [
+      "semiconductors",
+      "ai",
+      "manufacturing"
+    ]
+  },
+  {
+    "headline": "Open-Source Maintainers Call for Better Funding of Critical Software",
+    "topic": "Technology",
+    "keywords": [
+      "open source",
+      "funding",
+      "software security"
+    ]
+  },
+  {
+    "headline": "Cycling Team Wins Stage Race After Dramatic Mountain Finish",
+    "topic": "Sport",
+    "keywords": [
+      "cycling",
+      "stage race",
+      "mountains"
+    ]
+  },
+  {
+    "headline": "Archaeologists Uncover Roman Villa Beneath Farmland",
+    "topic": "Science",
+    "keywords": [
+      "archaeology",
+      "roman",
+      "history"
+    ]
+  },
+  {
+    "headline": "New Blood Test Could Detect Several Cancers at an Early Stage",
+    "topic": "Health",
+    "keywords": [
+      "cancer",
+      "blood test",
+      "screening"
+    ]
+  },
+  {
+    "headline": "Hospitals Report Winter Strain as Flu Cases Climb Early",
+    "topic": "Health",
+    "keywords": [
+      "flu",
+      "hospitals",
+      "winter"
+    ]
+  },
+  {
+    "headline": "Offshore Wind Farm Begins Supplying Power to a Million Homes",
+    "topic": "Environment",
+    "keywords": [
+      "wind power",
+      "renewables",
+      "electricity"
+    ]
+  },
+  {
+    "headline": "Debut Novel Tops Bestseller Lists After Word-of-Mouth Success",
+    "topic": "Culture",
+    "keywords": [
+      "books",
+      "fiction",
+      "bestseller"
+    ]
+  },
+  {
+    "headline": "Parliament Debates New Rules on Social Media for Under-16s",
+    "topic": "Politics",
+    "keywords": [
+      "social media",
+      "children",
+      "regulation"
+    ]
   }
 ]

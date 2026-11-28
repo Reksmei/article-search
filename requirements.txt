@@ -1,3 +1,4 @@
 scipy-spatial
 sentence-transformers
 json
+python-dotenv

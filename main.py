@@ -5,8 +5,9 @@ def main():
     '''
     Main function that makes the script executable
     '''
-    
+    print("---------------------------------------------------")
     print("Welcome to Reks' article search. Type quit to exit.")
+    print("---------------------------------------------------")
     
     # Create a loop allowing users to insert multiple queries through the terminal
     while True:

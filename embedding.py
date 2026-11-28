@@ -10,6 +10,7 @@ os.getenv("HF_TOKEN")
 
 embedding_model = SentenceTransformer("google/embeddinggemma-2")
 
+# Define higher level functions for embedding texts and queries
 def embed_articles(article_texts):
     '''
     Embeds a list of articles and returns a list of np array embeddings
@@ -22,7 +23,7 @@ def embed_query(query_text):
     '''
     return embedding_model.encode_query(query_text)
 
-# Fetch the articles
+# Fetch the articles from the json file
 json_path = Pathlib.Path(__file__).parent / "articles.json"
 
 with open(json_path, "r", encoding="utf-8") as f:
@@ -32,6 +33,12 @@ with open(json_path, "r", encoding="utf-8") as f:
 def create_article_text(article):
     '''
     Turns a dictionary of article information into embeddable text.
+
+    Args: 
+      article(dict): A dictionary with keys to the headline, topic and keywords.
+    
+    Returns:
+      An embeddable string.
     '''
 
     return f'''
