@@ -1,4 +1,4 @@
-scipy-spatial
+scipy
+numpy
 sentence-transformers
-json
 python-dotenv

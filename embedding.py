@@ -1,14 +1,18 @@
-from sentence_transformers import SentenceTransformer
-from dotenv import load_dotenv
+import os
+from pathlib import Path
 import json
-import Pathlib
+from dotenv import load_dotenv
+from sentence_transformers import SentenceTransformer
 
-# Load environmental credential to access EmbeddingGemma 
+# Load environmental credentials to access EmbeddingGemma 
 load_dotenv()
 
-os.getenv("HF_TOKEN")
+hf_token = os.getenv("HF_TOKEN")
 
-embedding_model = SentenceTransformer("google/embeddinggemma-2")
+embedding_model = SentenceTransformer(
+    "google/embeddinggemma-2",
+    token=hf_token
+)
 
 # Define higher level functions for embedding texts and queries
 def embed_articles(article_texts):
@@ -24,7 +28,7 @@ def embed_query(query_text):
     return embedding_model.encode_query(query_text)
 
 # Fetch the articles from the json file
-json_path = Pathlib.Path(__file__).parent / "articles.json"
+json_path = Path(__file__).parent / "articles.json"
 
 with open(json_path, "r", encoding="utf-8") as f:
     articles = json.load(f)
@@ -40,7 +44,6 @@ def create_article_text(article):
     Returns:
       An embeddable string.
     '''
-
     return f'''
     Headline: {article['headline']},
     Topic: {article['topic']},
